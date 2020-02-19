@@ -1,7 +1,9 @@
 ## helium.input
 
-`helium.input(inputType, callback, x, y, w, h)` the x,y,w,h are optional, if absent the subscription is for the whole element viewport   
-`helium.newWindow(x,y,w,h)` same as above 
+`helium.input(inputType, callback, x, y, w, h)`
+
+ the x,y,w,h are optional, if absent the subscription is for the whole element viewport   
+`helium.newWindow(x,y,w,h)`
 
 The Input module is the main intended way of using/catching user input, it's all callback based, there are 2 types of input subscriptions: Basic, Advanced
 
