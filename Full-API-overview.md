@@ -1,4 +1,19 @@
 ## All the user intended interfaces, classes and methods
+### User endpoints
+```lua
+helium(function)->ElementFactory --Calling the library directly with a function will create a new factory
+
+helium.input(subType,callback,starton,x,y,w,h) -- The new, preffered way of creating a subscription, if no x,y,w,h provided will cover whole element
+
+helium.input.newWindow(x, y, w, h) --Creates an input block (nothing behind will be triggered)
+
+helium.input.subscribe(x, y, w, h, subType, callback, startOn) --Old input method
+        subType -- Subscription type
+        callback -- Subscription callback on event
+        startOn -- a bool to disable a subscription by default
+```
+
+
 ### Classes
 #### Element
 ```lua
@@ -22,19 +37,6 @@ helium.element.newProxy({}) --Creates a new proxy table, that's tracked by the c
 HeliumLoader(filepath) -> ElementFactory--Global
 ```
 
-#### User endpoints
-```lua
-helium(function)->ElementFactory --Calling the library directly with a function will create a new factory
-
-helium.input(subType,callback,starton,x,y,w,h) -- The new, preffered way of creating a subscription, if no x,y,w,h provided will cover whole element
-
-helium.input.newWindow(x, y, w, h) --Creates an input block (nothing behind will be triggered)
-
-helium.input.subscribe(x, y, w, h, subType, callback, startOn) --Old input method
-        subType -- Subscription type
-        callback -- Subscription callback on event
-        startOn -- a bool to disable a subscription by default
-```
 
 #### Subscription Types: 
 ```lua
