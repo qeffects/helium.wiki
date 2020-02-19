@@ -22,4 +22,18 @@ They are a special type of tables in Lua, which allow capturing the setting of f
 
 Elements can be perfectly nested inside eachother, so you can build complex trees like window - > button - > icon, and they will all update and re-render in unison.
 
-Read further: State, Param, View
+### Outside
+The elements aren't just sandboxed inside, there are a few user access intended fields, like Element.parameters, Element.state, Element.view, they are exactly the thing the internal functions get, so change or use them freely.
+(e.g. setting some state from outside, or swapping parameters or getting a buttons status)
+
+to summarize:
+```lua
+Element
+   	:draw(x,y) --Renders the element at a location
+	:undraw() --Removes the element from the render buffer
+	.state = {} --The current element state, accessible from outside
+	.parameters = {} --The current parameters, accessible from outside
+	.view = {x=0,y=0,w=0,h=0,locked=false}--The current view state, locked should be set by an element internally, if it's going to change the view table.
+```
+
+Read further: State, input
