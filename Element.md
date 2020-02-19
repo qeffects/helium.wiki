@@ -36,4 +36,4 @@ Element
 	.view = {x=0,y=0,w=0,h=0,locked=false}--The current view state, locked should be set by an element internally, if it's going to change the view table.
 ```
 
-Read further: State, input
+Read further: State, input, view
