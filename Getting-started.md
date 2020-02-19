@@ -87,9 +87,8 @@ end
 ```
 
 Further reading:
-Element,
-State,
-Lifecycle,
-Parameters,
-View,
-Input
+[Element](https://github.com/qfluxstudio/helium/wiki/Element),
+[State](https://github.com/qfluxstudio/helium/wiki/State-&-newProxy),
+[View](https://github.com/qfluxstudio/helium/wiki/View),
+[Input](https://github.com/qfluxstudio/helium/wiki/Input),
+[Lifecycle](https://github.com/qfluxstudio/helium/wiki/Element-Lifecycle),
