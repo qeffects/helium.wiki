@@ -34,8 +34,6 @@ local button = function(param,state,view)
 			love.graphics.setColor(0.3,0.3,0.5)
 		end
 		love.graphics.rectangle('fill', 0, 0, view.w, view.h)
-		love.graphics.setColor(1,1,1)
-		love.graphics.printf("Pressed? "..tostring(state.pressed),0,view.h/2-5,view.w,'center')
 	end
 end
 
@@ -45,6 +43,7 @@ local button = buttonFactory({}, 200, 100)
 button:draw(10,10)
 ```
 
+put this in to your main love
 
 ![alt text](https://i.imgur.com/polli7q.jpg "Before")
 ![alt text](https://i.imgur.com/VGql2He.jpg "After")
