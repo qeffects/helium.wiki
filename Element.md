@@ -1,10 +1,10 @@
 ## api
 
-Element:draw(x,y) --Renders the element at a location
-Element:undraw() --Removes the element from the render buffer
-Element.state = {} --The current element state, accessible from outside
-Element.parameters = {} --The current parameters, accessible from outside
-Element.view = {x=0,y=0,w=0,h=0,locked=false}--The current view state, locked should be set by an element internally, if it's going to change the view table
+Element:draw(x,y) --Renders the element at a location    
+Element:undraw() --Removes the element from the render buffer    
+Element.state = {} --The current element state, accessible from outside    
+Element.parameters = {} --The current parameters, accessible from outside    
+Element.view = {x=0,y=0,w=0,h=0,locked=false}--The current view state, locked should be set by an element    internally, if it's going to change the view table   
 
 ## intermediary overview of the element
 
