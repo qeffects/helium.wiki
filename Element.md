@@ -1,7 +1,15 @@
+## api
+
+Element:draw(x,y) --Renders the element at a location
+Element:undraw() --Removes the element from the render buffer
+Element.state = {} --The current element state, accessible from outside
+Element.parameters = {} --The current parameters, accessible from outside
+Element.view = {x=0,y=0,w=0,h=0,locked=false}--The current view state, locked should be set by an element internally, if it's going to change the view table
+
 ## intermediary overview of the element
 
 ```lua
-function element(param,state,view)
+function elementFunction(param,state,view)
    return function()
    end
 end
@@ -9,6 +17,14 @@ end
 
 As you can see, an element is simply 2 nested functions, one returning another
 Everything else in an element's lifecycle is handled by helium, and you don't need to immediately worry about
+
+## creating an element
+
+Simply pass the element function in to `helium()`, back you'll get an element factory, which can be used like this:
+```lua
+local factory = helium(elementFunction)
+local elementInstance1 = factory(param,width,height)
+```
 
 ### The big idea:
 
@@ -25,15 +41,5 @@ Elements can be perfectly nested inside eachother, so you can build complex tree
 ### Outside
 The elements aren't just sandboxed inside, there are a few user access intended fields, like Element.parameters, Element.state, Element.view, they are exactly the thing the internal functions get, so change or use them freely.
 (e.g. setting some state from outside, or swapping parameters or getting a buttons status)
-
-to summarize:
-```lua
-Element
-   	:draw(x,y) --Renders the element at a location
-	:undraw() --Removes the element from the render buffer
-	.state = {} --The current element state, accessible from outside
-	.parameters = {} --The current parameters, accessible from outside
-	.view = {x=0,y=0,w=0,h=0,locked=false}--The current view state, locked should be set by an element internally, if it's going to change the view table.
-```
 
 Read further: State, input, view
