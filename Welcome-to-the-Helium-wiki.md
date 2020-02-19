@@ -1,3 +1,5 @@
+![alt text](https://i.imgur.com/ZQBQfsa.png "Helium")
+
 The infinitely customizable, nippy, and overall just very pleasant to use **UI framework**.
 
 If you're looking to get started, here's where you need to go:  [Getting started](https://github.com/qfluxstudio/helium/wiki/Getting-started)
