@@ -40,3 +40,18 @@ Say you need multiple layers of inputs in your UI, use this command to create a 
 x,y work the same as subscriptions
 One thing to be careful about is, that as long as this element exists, it will block that region of screen from inputs,
 So use **state.onFirstDraw** and **state.onDestroy**
+
+
+#### Subscription Types: 
+```lua
+Advanced:
+    "clicked" --Gets called whenever the subscribed area is pressed, with an optional return callback
+	"dragged" --Gets called whenever the subscribed area is dragged, with an optional 'finish' callback
+	"hover" --Gets called whenever a mouse enters the element
+Basic events:
+    "mousepressed" --Gets called whenever the subscribed area gets pressed
+    "mousereleased" --Gets called whenever mouse is released in the subscription area
+    "mousepressed_outside" --This type gets called when mouse is pressed outside the subscription area
+	"mousereleased_outside" --This type gets called when mouse is released outside the sub area
+	"keypressed" --Basic keyboard input
+```
