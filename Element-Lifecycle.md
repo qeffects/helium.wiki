@@ -1,1 +1,0 @@
-![Element lifecycle](https://i.imgur.com/rPs4H3D.jpg)
